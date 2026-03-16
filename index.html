@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>MilaCare Babysitting</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&family=Playfair+Display:ital,wght@0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav>
+      <div class="links">
+        <a href="#home" data-i18n="nav_home">Home</a>
+        <a href="#services" data-i18n="nav_services">Services</a>
+        <a href="#schedule" data-i18n="nav_schedule">Schedule</a>
+        <a href="#testimonials" data-i18n="nav_testimonials">Testimonials</a>
+      </div>
+      <div class="controls">
+        <button id="themeBtn">Auto Theme</button>
+        <button id="darkBtn">Dark</button>
+        <button class="langBtn" data-lang="pt">PT</button>
+        <button class="langBtn" data-lang="en">EN</button>
+        <button class="langBtn" data-lang="no">NO</button>
+      </div>
+    </nav>
+
+    <header id="home">
+      <img src="logo.png" class="logo" alt="Logo" />
+      <h1 data-i18n="title">Mila Care</h1>
+      <p data-i18n="subtitle">Care, safety and love for your little one</p>
+    </header>
+
+    <div class="container">
+      <div class="perfil">
+        <img src="pic.jpg" alt="Profile" />
+      </div>
+
+      <h2 data-i18n="about_title">About Me</h2>
+      <p data-i18n="about_text">
+        I am a beginner babysitter, but I already have experience taking care of
+        my neighbor’s baby. While the mother was out, I stayed responsible,
+        ensuring safety and attention while the baby slept. I am patient,
+        responsible and caring.
+      </p>
+
+      <h2 data-i18n="price_title">Price per hour</h2>
+      <p class="price" data-i18n="price_value">120 NOK per hour</p>
+
+      <section id="services">
+        <h2 data-i18n="services_title">What I Offer</h2>
+
+        <div class="icons">
+          <div class="icon-box">
+            <img
+              src="https://cdn-icons-png.flaticon.com/512/2920/2920244.png"
+              alt=""
+            />
+            <p data-i18n="icon_safe">Safe Care</p>
+          </div>
+          <div class="icon-box">
+            <img
+              src="https://cdn-icons-png.flaticon.com/512/2920/2920256.png"
+              alt=""
+            />
+            <p data-i18n="icon_feeding">Feeding Help</p>
+          </div>
+          <div class="icon-box">
+            <img
+              src="https://cdn-icons-png.flaticon.com/512/2920/2920232.png"
+              alt=""
+            />
+            <p data-i18n="icon_play">Playtime</p>
+          </div>
+        </div>
+
+        <table>
+          <tr>
+            <th data-i18n="table_service">Service</th>
+            <th data-i18n="table_description">Description</th>
+          </tr>
+          <tr>
+            <td>Baby Monitoring</td>
+            <td data-i18n="service_monitor">
+              Watching the baby while sleeping or playing safely.
+            </td>
+          </tr>
+          <tr>
+            <td>Light Cleaning</td>
+            <td data-i18n="service_clean">
+              Keeping the baby’s area tidy and organized.
+            </td>
+          </tr>
+          <tr>
+            <td>Feeding Assistance</td>
+            <td data-i18n="service_feed">
+              Helping with bottles or simple meals if needed.
+            </td>
+          </tr>
+          <tr>
+            <td>Playtime</td>
+            <td data-i18n="service_play">
+              Interactive and safe activities for stimulation.
+            </td>
+          </tr>
+        </table>
+      </section>
+
+      <section id="schedule" class="schedule">
+        <h2 data-i18n="schedule_title">Schedule an Appointment</h2>
+        <p data-i18n="schedule_text">
+          Choose a date and time and send me a message. I will confirm as soon
+          as possible.
+        </p>
+        <form
+          action="mailto:msiilvahh46@gmail.com"
+          method="POST"
+          enctype="text/plain"
+        ></form>
+        <form onsubmit="return sendSchedule();">
+          <label data-i18n="schedule_name">Name:</label>
+          <input type="text" id="name" required />
+
+          <label data-i18n="schedule_email">Email:</label>
+          <input type="email" id="email" required />
+
+          <label data-i18n="schedule_date">Date:</label>
+          <input type="date" id="date" required />
+
+          <label data-i18n="schedule_time">Time:</label>
+          <input type="time" id="time" required />
+
+          <label data-i18n="schedule_message">Message:</label>
+          <textarea id="message" rows="4"></textarea>
+
+          <button class="btn" type="submit" data-i18n="schedule_button">
+            Send Request
+          </button>
+        </form>
+      </section>
+
+      <section id="testimonials" class="testimonials">
+        <h2 data-i18n="testimonials_title">Client Testimonials</h2>
+
+        <div class="testimonial" data-i18n="test1">
+          “She is very responsible and sweet. My baby loved her!” — Emily R.
+        </div>
+        <div class="testimonial" data-i18n="test2">
+          “Great communication and very patient. Highly recommended.” — Sarah M.
+        </div>
+        <div class="testimonial" data-i18n="test3">
+          “Trustworthy and caring. I felt safe leaving my baby with her.” — Anna
+          L.
+        </div>
+      </section>
+
+      <button class="btn" onclick="scrollToTop()" data-i18n="back_top">
+        Back to top
+      </button>
+    </div>
+
+    <footer>© 2026 - MilaCare</footer>
+    <script src="script.js"></script>
+  </body>
+</html>

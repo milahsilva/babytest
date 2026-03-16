@@ -1,0 +1,194 @@
+:root {
+  --rosa1: #ff7eb6;
+  --rosa2: #ff4fa3;
+  --azul1: #6aa9ff;
+  --azul2: #3a7bff;
+  --verde1: #6aff9b;
+  --verde2: #2ecc71;
+  --dourado1: #f7d774;
+  --dourado2: #e0b84a;
+
+  --cor1: var(--rosa1);
+  --cor2: var(--rosa2);
+  --bg: #fff7fc;
+  --texto: #333;
+  --card-bg: #ffffff;
+}
+
+body.dark {
+  --bg: #121212;
+  --texto: #f5f5f5;
+  --card-bg: #1f1f1f;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: var(--bg);
+  color: var(--texto);
+  transition:
+    background 0.4s,
+    color 0.4s;
+}
+
+nav {
+  background: var(--cor2);
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav .links a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav .controls button {
+  margin-left: 8px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+header {
+  background: linear-gradient(135deg, var(--cor1), var(--cor2));
+  padding: 40px 20px;
+  text-align: center;
+  color: white;
+}
+
+header img.logo {
+  width: 110px;
+  margin-bottom: 10px;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 30px auto;
+  background: var(--card-bg);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.perfil {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.perfil img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid var(--cor1);
+}
+
+h2 {
+  color: var(--cor1);
+  margin-top: 0;
+}
+
+.price {
+  font-weight: bold;
+  background: rgba(0, 0, 0, 0.03);
+  padding: 8px 12px;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+table th,
+table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+table th {
+  background: var(--cor1);
+  color: white;
+}
+
+.icons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 25px 0;
+  justify-content: center;
+}
+
+.icon-box {
+  text-align: center;
+  width: 120px;
+}
+
+.icon-box img {
+  width: 60px;
+}
+
+.testimonials {
+  margin-top: 25px;
+}
+
+.testimonial {
+  background: rgba(0, 0, 0, 0.03);
+  padding: 12px;
+  border-left: 4px solid var(--cor2);
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.btn {
+  background: var(--cor1);
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.schedule {
+  margin-top: 30px;
+}
+
+.schedule form input,
+.schedule form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: transparent;
+  color: inherit;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+  background: var(--cor2);
+  color: white;
+}
+
+@media (max-width: 700px) {
+  .icons {
+    flex-direction: column;
+    align-items: center;
+  }
+}
